@@ -1,0 +1,3 @@
+*.bsl text eol=lf linguist-language=1C:Enterprise
+*.md text eol=lf
+LICENSE text eol=lf
